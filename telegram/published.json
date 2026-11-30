@@ -3407,19 +3407,19 @@
       "published_at": "2026-11-22T03:52:14.450Z",
       "hd_published": true,
       "sd_published": false,
-      "telegram_msg_id_hd": 260,
+      "telegram_msg_id_hd": 271,
       "telegram_msg_id_sd": null,
       "file_ref_hd": {
         "id": "5771749340682919903",
         "access_hash": "9084457019884281811",
-        "file_reference": "BgAAAAEIDwTcAAABBGsCZu7IW/D9yYNNX4LAOaSWltWI",
+        "file_reference": "BgAAAAEIDwTcAAABD2sNtytBLUX9C5zITArJtF4eGeqz",
         "mime_type": "video/mp4",
         "size": 1024921500,
         "dc_id": 4
       },
       "file_ref_sd": null,
-      "published_at_hd": "2026-11-22T03:52:14.450Z",
-      "telegram_msg_id": 260
+      "published_at_hd": "2026-11-30T17:49:32.074Z",
+      "telegram_msg_id": 271
     },
     {
       "id": "496631",
@@ -3428,19 +3428,19 @@
       "published_at": "2026-11-22T03:55:15.423Z",
       "hd_published": true,
       "sd_published": false,
-      "telegram_msg_id_hd": 261,
+      "telegram_msg_id_hd": 272,
       "telegram_msg_id_sd": null,
       "file_ref_hd": {
         "id": "5771749340682919904",
         "access_hash": "8461846415476477595",
-        "file_reference": "BgAAAAEIDwTcAAABBWsCZ6Nf6WSM7XAGZT2j4uh2DGoo",
+        "file_reference": "BgAAAAEIDwTcAAABEGsNt+qDyZZpTP6eAb0ugyG9PZaQ",
         "mime_type": "video/mp4",
         "size": 1024827678,
         "dc_id": 4
       },
       "file_ref_sd": null,
-      "published_at_hd": "2026-11-22T03:55:15.423Z",
-      "telegram_msg_id": 261
+      "published_at_hd": "2026-11-30T17:52:42.867Z",
+      "telegram_msg_id": 272
     },
     {
       "id": "498201",
@@ -3449,19 +3449,19 @@
       "published_at": "2026-11-28T13:52:20.335Z",
       "hd_published": true,
       "sd_published": false,
-      "telegram_msg_id_hd": 270,
+      "telegram_msg_id_hd": 273,
       "telegram_msg_id_sd": null,
       "file_ref_hd": {
         "id": "5789489226357678666",
         "access_hash": "-2534075370227064036",
-        "file_reference": "BgAAAAEIDwTcAAABDmsK3JR+gGL2pq/8BlWOHKkl1SJQ",
+        "file_reference": "BgAAAAEIDwTcAAABEWsNuJPyCoaK3LJnlwhy4qpIRFok",
         "mime_type": "video/mp4",
         "size": 1180772323,
         "dc_id": 4
       },
       "file_ref_sd": null,
-      "published_at_hd": "2026-11-28T13:52:20.335Z",
-      "telegram_msg_id": 270
+      "published_at_hd": "2026-11-30T17:55:31.597Z",
+      "telegram_msg_id": 273
     }
   ]
 }
