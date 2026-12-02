@@ -1516,6 +1516,69 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-11-26T20:36:25.681Z",
       "telegram_msg_id": 268
+    },
+    {
+      "id": "501132",
+      "episode_num": 72,
+      "title": "La Villa des Cœurs Brisés (2015) - S11E72 - Episode 72",
+      "published_at": "2026-12-02T23:00:42.834Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 275,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5800677074997878549",
+        "access_hash": "-5626341728756454772",
+        "file_reference": "BgAAAAEIDwTcAAABE2sQoxqDNgYTPuG898bxayDJ9Uiy",
+        "mime_type": "video/mp4",
+        "size": 425647234,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-02T23:00:42.834Z",
+      "telegram_msg_id": 275
+    },
+    {
+      "id": "501245",
+      "episode_num": 73,
+      "title": "La Villa des Cœurs Brisés (2015) - S11E73 - Episode 73",
+      "published_at": "2026-12-02T23:04:19.885Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 276,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5800677074997878550",
+        "access_hash": "2977460101479407455",
+        "file_reference": "BgAAAAEIDwTcAAABFGsQo/OyS9xd82NCuwRHhFWvoIuV",
+        "mime_type": "video/mp4",
+        "size": 470692899,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-02T23:04:19.885Z",
+      "telegram_msg_id": 276
+    },
+    {
+      "id": "501502",
+      "episode_num": 74,
+      "title": "La Villa des Cœurs Brisés (2015) - S11E74 - Episode 74",
+      "published_at": "2026-12-02T23:06:14.904Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 277,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5800677074997878551",
+        "access_hash": "4660246678571010252",
+        "file_reference": "BgAAAAEIDwTcAAABFWsQpGbEokgpKiauqMZXyNik3Iuj",
+        "mime_type": "video/mp4",
+        "size": 593083610,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-02T23:06:14.904Z",
+      "telegram_msg_id": 277
     }
   ],
   "series_9066_s9": [
@@ -2788,6 +2851,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-11-27T14:33:55.263Z",
       "telegram_msg_id": 269
+    },
+    {
+      "id": "501200",
+      "episode_num": 55,
+      "title": "Les Apprentis Aventuriers (2016) - S09E55 - Épisode 55",
+      "published_at": "2026-12-02T23:08:45.359Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 278,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5800677074997878553",
+        "access_hash": "-2920700290966142154",
+        "file_reference": "BgAAAAEIDwTcAAABFmsQpP0YFDNburT7RnO4dlmQF5M/",
+        "mime_type": "video/mp4",
+        "size": 801820487,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-02T23:08:45.359Z",
+      "telegram_msg_id": 278
     }
   ],
   "series_test_s1": [
