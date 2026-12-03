@@ -12,7 +12,11 @@
     "tf1_program_slug": "la-villa-des-coeurs-brises",
     "tf1_channel_slug": "tfx",
     "delayed_release": false,
-    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_6715_s11.jpg"
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_6715_s11.jpg",
+    "free_channel_id": "-1006038993969",
+    "free_channel_title": "La Villa des cœurs brisés • Saison 11",
+    "free_channel_invite": "https://t.me/+S4Hxw2IJUtxiODA0",
+    "free_delay_episodes": 2
   },
   {
     "id": "series_9066_s9",
@@ -25,7 +29,11 @@
     "enabled": true,
     "source_priority": "foxbleu",
     "delayed_release": false,
-    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_9066_s9.jpg"
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_9066_s9.jpg",
+    "free_channel_id": "-1005917537071",
+    "free_channel_title": "Les Apprentis Aventuriers • Saison 9",
+    "free_channel_invite": "https://t.me/+NiNpPU7UY2djZGU0",
+    "free_delay_episodes": 2
   },
   {
     "id": "series_9193_s1",
@@ -36,7 +44,11 @@
     "template": "<b>{titre}</b> {emoji} Saison {saison}\n\nÉpisode {episode}",
     "channel_id": "-1004430169308",
     "enabled": true,
-    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_9193_s1.jpg"
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_9193_s1.jpg",
+    "free_channel_id": "-1006082341302",
+    "free_channel_title": "Minerva Academy • Saison 1",
+    "free_channel_invite": "https://t.me/+5MvK-_qr_zZmMDJk",
+    "free_delay_episodes": 2
   },
   {
     "id": "series_4115_s3",
@@ -48,7 +60,11 @@
     "channel_id": "-1004430169308",
     "enabled": true,
     "photo": "/var/www/telegram-reality-publisher/assets/shows/series_4115_s3.jpg",
-    "source_priority": "xtream"
+    "source_priority": "xtream",
+    "free_channel_id": "-1005716908500",
+    "free_channel_title": "Frenchie Shore • Saison 3",
+    "free_channel_invite": "https://t.me/+iPWSlzJkJU04YzI0",
+    "free_delay_episodes": 2
   },
   {
     "id": "series_4115_s1",
@@ -60,7 +76,11 @@
     "channel_id": "-1004430169308",
     "enabled": true,
     "source_priority": "xtream",
-    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_4115_s1.jpg"
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_4115_s1.jpg",
+    "free_channel_id": "-1005884735954",
+    "free_channel_title": "Frenchie Shore • Saison 1",
+    "free_channel_invite": "https://t.me/+4nVA9iQIls03MjI0",
+    "free_delay_episodes": 2
   },
   {
     "id": "series_4115_s2",
@@ -72,7 +92,11 @@
     "channel_id": "-1004430169308",
     "enabled": true,
     "source_priority": "xtream",
-    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_4115_s2.jpg"
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_4115_s2.jpg",
+    "free_channel_id": "-1005828916217",
+    "free_channel_title": "Frenchie Shore • Saison 2",
+    "free_channel_invite": "https://t.me/+sZaGsEa_CKdlMWU0",
+    "free_delay_episodes": 2
   },
   {
     "id": "series_1639_s8",
@@ -83,6 +107,11 @@
     "template": "<b>{titre}</b> {emoji} Saison {saison}\n\nÉpisode {episode}",
     "channel_id": "-1004430169308",
     "source_priority": "xtream",
-    "enabled": true
+    "enabled": true,
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_1639_s8.jpg",
+    "free_channel_id": "-1005909458312",
+    "free_channel_title": "C'est la famille • Saison 8",
+    "free_channel_invite": "https://t.me/+ZvEnWPZO0yZiM2U0",
+    "free_delay_episodes": 2
   }
 ]
