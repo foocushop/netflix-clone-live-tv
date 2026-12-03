@@ -1579,6 +1579,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-02T23:06:14.904Z",
       "telegram_msg_id": 277
+    },
+    {
+      "id": "502069",
+      "episode_num": 75,
+      "title": "La Villa des Cœurs Brisés (2015) - S11E75 - Episode 75",
+      "published_at": "2026-12-03T21:09:33.365Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 288,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5805426119121318077",
+        "access_hash": "-679909416497477111",
+        "file_reference": "BgAAAAEIDwTcAAABIGsR2o0odVjRf6vVJNNC2GXkDb4A",
+        "mime_type": "video/mp4",
+        "size": 599921949,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T21:09:33.365Z",
+      "telegram_msg_id": 288
     }
   ],
   "series_9066_s9": [
