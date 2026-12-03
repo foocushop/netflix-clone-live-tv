@@ -3547,5 +3547,133 @@
       "published_at_hd": "2026-11-30T20:09:18.466Z",
       "telegram_msg_id": 274
     }
+  ],
+  "series_1639_s8": [
+    {
+      "id": "501492",
+      "episode_num": 1,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E01",
+      "published_at": "2026-12-03T18:59:34.654Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 279,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5803174319307632107",
+        "access_hash": "-8644174106006758241",
+        "file_reference": "BgAAAAEIDwTcAAABF2sRvBaUfoqjIGGb1A2La5zNFHd/",
+        "mime_type": "video/mp4",
+        "size": 359004520,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T18:59:34.654Z",
+      "telegram_msg_id": 279
+    },
+    {
+      "id": "501493",
+      "episode_num": 2,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E02",
+      "published_at": "2026-12-03T19:00:51.534Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 280,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5803174319307632108",
+        "access_hash": "1609851973125212800",
+        "file_reference": "BgAAAAEIDwTcAAABGGsRvGPIVwFNx3o44kaflxXFj4qQ",
+        "mime_type": "video/mp4",
+        "size": 300648038,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T19:00:51.534Z",
+      "telegram_msg_id": 280
+    },
+    {
+      "id": "501494",
+      "episode_num": 3,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E03",
+      "published_at": "2026-12-03T19:05:56.496Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 281,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5803174319307632109",
+        "access_hash": "-8033556030795912426",
+        "file_reference": "BgAAAAEIDwTcAAABGWsRvZS2C6QBYmvUXL/mwBw+MzVC",
+        "mime_type": "video/mp4",
+        "size": 409277136,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T19:05:56.496Z",
+      "telegram_msg_id": 281
+    },
+    {
+      "id": "501495",
+      "episode_num": 4,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E04",
+      "published_at": "2026-12-03T19:18:13.699Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 282,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5805426119121318044",
+        "access_hash": "-7995589334237813089",
+        "file_reference": "BgAAAAEIDwTcAAABGmsRwHX6d2W1k0ivND/yvHmMAaVb",
+        "mime_type": "video/mp4",
+        "size": 503315911,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T19:18:13.699Z",
+      "telegram_msg_id": 282
+    },
+    {
+      "id": "501496",
+      "episode_num": 5,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E05",
+      "published_at": "2026-12-03T19:20:17.699Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 283,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5805426119121318046",
+        "access_hash": "8060303141797331301",
+        "file_reference": "BgAAAAEIDwTcAAABG2sRwPGY7OEur5SivmhHjho2mk5C",
+        "mime_type": "video/mp4",
+        "size": 433099605,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T19:20:17.699Z",
+      "telegram_msg_id": 283
+    },
+    {
+      "id": "501497",
+      "episode_num": 6,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E06",
+      "published_at": "2026-12-03T19:40:09.454Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 284,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5805426119121318050",
+        "access_hash": "4894821071482989736",
+        "file_reference": "BgAAAAEIDwTcAAABHGsRxZnm7h1pO+sjX8D1fAc2YJvg",
+        "mime_type": "video/mp4",
+        "size": 1110843501,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T19:40:09.454Z",
+      "telegram_msg_id": 284
+    }
   ]
 }

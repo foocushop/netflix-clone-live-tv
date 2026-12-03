@@ -35,7 +35,8 @@
     "emoji": "🔥",
     "template": "<b>{titre}</b> {emoji} Saison {saison}\n\nÉpisode {episode}",
     "channel_id": "-1004430169308",
-    "enabled": true
+    "enabled": true,
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_9193_s1.jpg"
   },
   {
     "id": "series_4115_s3",
@@ -72,5 +73,16 @@
     "enabled": true,
     "source_priority": "xtream",
     "photo": "/var/www/telegram-reality-publisher/assets/shows/series_4115_s2.jpg"
+  },
+  {
+    "id": "series_1639_s8",
+    "series_id": 1639,
+    "season": 8,
+    "name": "C'est la famille : Bienvenue dans leur vraie vie",
+    "emoji": "📺",
+    "template": "<b>{titre}</b> {emoji} Saison {saison}\n\nÉpisode {episode}",
+    "channel_id": "-1004430169308",
+    "source_priority": "xtream",
+    "enabled": true
   }
 ]
