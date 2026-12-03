@@ -3674,6 +3674,48 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-03T19:40:09.454Z",
       "telegram_msg_id": 284
+    },
+    {
+      "id": "501498",
+      "episode_num": 7,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E07",
+      "published_at": "2026-12-03T20:02:12.023Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 286,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5805426119121318060",
+        "access_hash": "1598791153959159032",
+        "file_reference": "BgAAAAEIDwTcAAABHmsRyvbrOlUBmijzmQi4n9P0rcgR",
+        "mime_type": "video/mp4",
+        "size": 1040273283,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T20:03:02.696Z",
+      "telegram_msg_id": 286
+    },
+    {
+      "id": "501499",
+      "episode_num": 8,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E08",
+      "published_at": "2026-12-03T20:21:08.208Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 287,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5805426119121318066",
+        "access_hash": "3898230361104230322",
+        "file_reference": "BgAAAAEIDwTcAAABH2sRzzNX4gHEBJ3BO95geWLrMk5+",
+        "mime_type": "video/mp4",
+        "size": 966495705,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-03T20:21:08.208Z",
+      "telegram_msg_id": 287
     }
   ]
 }
