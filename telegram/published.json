@@ -3575,19 +3575,19 @@
       "published_at": "2026-12-05T09:56:00.854Z",
       "hd_published": true,
       "sd_published": false,
-      "telegram_msg_id_hd": 290,
+      "telegram_msg_id_hd": 291,
       "telegram_msg_id_sd": null,
       "file_ref_hd": {
-        "id": "5809781383463184159",
-        "access_hash": "8071206006944403832",
-        "file_reference": "BgAAAAEIDwTcAAABImsT37D5tLpnmeohMvBDsSyQajqf",
+        "id": "5812033183276867952",
+        "access_hash": "-5697057037530325474",
+        "file_reference": "BgAAAAEIDwTcAAABI2sUrk4B13YDPTC+Y+K221ib70Fa",
         "mime_type": "video/mp4",
-        "size": 1289594821,
+        "size": 1273837920,
         "dc_id": 4
       },
       "file_ref_sd": null,
-      "published_at_hd": "2026-12-05T09:56:00.854Z",
-      "telegram_msg_id": 290
+      "published_at_hd": "2026-12-06T00:37:34.536Z",
+      "telegram_msg_id": 291
     }
   ],
   "series_1639_s8": [
