@@ -1600,6 +1600,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-03T21:09:33.365Z",
       "telegram_msg_id": 288
+    },
+    {
+      "id": "503121",
+      "episode_num": 76,
+      "title": "La Villa des Cœurs Brisés (2015) - S11E76 - Le Debrief partie 1",
+      "published_at": "2026-12-07T21:42:46.014Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 292,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5816587648201924234",
+        "access_hash": "-4178633194966703412",
+        "file_reference": "BgAAAAEIDwTcAAABJGsXKFVSlaExWO7stFKvWfqYgoTF",
+        "mime_type": "video/mp4",
+        "size": 1616265789,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-07T21:42:46.014Z",
+      "telegram_msg_id": 292
     }
   ],
   "series_9066_s9": [
