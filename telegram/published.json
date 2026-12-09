@@ -1621,6 +1621,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-07T21:42:46.014Z",
       "telegram_msg_id": 292
+    },
+    {
+      "id": "xs_6715_s11_e77",
+      "episode_num": 77,
+      "title": "Le Debrief Partie 2",
+      "published_at": "2026-12-09T01:45:31.776Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 293,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5821091247829294943",
+        "access_hash": "6674965144869014160",
+        "file_reference": "BgAAAAEIDwTcAAABJWsYsruyes8P+mQINIe0TW9Og8AE",
+        "mime_type": "video/mp4",
+        "size": 398279413,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-09T01:45:31.776Z",
+      "telegram_msg_id": 293
     }
   ],
   "series_9066_s9": [
