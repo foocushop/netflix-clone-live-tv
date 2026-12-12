@@ -3630,6 +3630,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-06T00:37:34.536Z",
       "telegram_msg_id": 291
+    },
+    {
+      "id": "503833",
+      "episode_num": 5,
+      "title": "Frenchie Shore (2023) - S03E05 - Épisode 5",
+      "published_at": "2026-12-12T15:23:41.970Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 299,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5830246760894703005",
+        "access_hash": "2557594224056643089",
+        "file_reference": "BgAAAAEIDwTcAAABK2sdZv2nZET0IbgUHN6wtfy+NZGs",
+        "mime_type": "video/mp4",
+        "size": 1135063674,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-12T15:23:41.970Z",
+      "telegram_msg_id": 299
     }
   ],
   "series_1639_s8": [
