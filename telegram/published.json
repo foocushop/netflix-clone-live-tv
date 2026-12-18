@@ -4052,6 +4052,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-17T15:41:29.256Z",
       "telegram_msg_id": 304
+    },
+    {
+      "id": "505782",
+      "episode_num": 20,
+      "title": "C'est la famille : Bienvenue dans leur vraie vie (2022) - S08E20",
+      "published_at": "2026-12-18T15:38:05.715Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 305,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5850510627050628453",
+        "access_hash": "3016105919235848104",
+        "file_reference": "BgAAAAEIDwTcAAABMWslU10OU+HMwn0e4mmziP3Hg1I8",
+        "mime_type": "video/mp4",
+        "size": 1105096555,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-18T15:38:05.715Z",
+      "telegram_msg_id": 305
     }
   ]
 }
