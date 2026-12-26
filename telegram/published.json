@@ -3672,6 +3672,27 @@
       "file_ref_sd": null,
       "published_at_hd": "2026-12-19T10:48:52.967Z",
       "telegram_msg_id": 306
+    },
+    {
+      "id": "507961",
+      "episode_num": 7,
+      "title": "Frenchie Shore (2023) - S03E07 - Épisode 7",
+      "published_at": "2026-12-26T11:29:24.474Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 307,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5870960151757858294",
+        "access_hash": "-2861648322553261834",
+        "file_reference": "BgAAAAEIDwTcAAABM2svpRT8TZ7vyur7vFRZwIJLkQTd",
+        "mime_type": "video/mp4",
+        "size": 1262330860,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2026-12-26T11:29:24.474Z",
+      "telegram_msg_id": 307
     }
   ],
   "series_1639_s8": [
