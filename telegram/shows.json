@@ -113,5 +113,25 @@
     "free_channel_title": "C'est la famille • Saison 8",
     "free_channel_invite": "https://t.me/+ZvEnWPZO0yZiM2U0",
     "free_delay_episodes": 2
+  },
+  {
+    "id": "series_6717_s5",
+    "series_id": 6717,
+    "tmdb_id": 209400,
+    "season": 5,
+    "name": "Les cinquante",
+    "series_name": "Les 50 All Star",
+    "emoji": "🦁",
+    "template": "<b>{titre}</b> {emoji} Saison {saison}\n\nÉpisode {episode}",
+    "channel_id": "-1004430169308",
+    "enabled": true,
+    "source_priority": "xtream",
+    "delayed_release": false,
+    "photo": "/var/www/telegram-reality-publisher/assets/shows/series_6717_s5.jpg",
+    "free_channel_id": "-1005883565145",
+    "free_channel_title": "Les 50 All Star • Saison 5",
+    "free_channel_invite": "https://t.me/+UhLdqwEoHog5MjJk",
+    "free_delay_episodes": 2,
+    "initial_free_episodes": 2
   }
 ]

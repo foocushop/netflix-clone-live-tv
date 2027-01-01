@@ -4158,5 +4158,49 @@
       "published_at_hd": "2026-12-29T10:45:29.914Z",
       "telegram_msg_id": 309
     }
+  ],
+  "series_6717_s5": [
+    {
+      "id": "xs_6717_s5_e1",
+      "episode_num": 1,
+      "title": "Qui sera l'ultime élu ?",
+      "published_at": "2027-01-01T00:22:07.635Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 310,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5888564191912055820",
+        "access_hash": "8095238940096498402",
+        "file_reference": "BgAAAAEIDwTcAAABNms28a9M/IDCyxyywPCzWasUyC8u",
+        "mime_type": "video/mp4",
+        "size": 538855026,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2027-01-01T00:22:07.635Z",
+      "telegram_msg_id": 310
+    },
+    {
+      "id": "xs_6717_s5_e2",
+      "episode_num": 2,
+      "title": "Direct",
+      "published_at": "2027-01-01T00:24:00.130Z",
+      "hd_published": true,
+      "sd_published": false,
+      "telegram_msg_id_hd": 311,
+      "telegram_msg_id_sd": null,
+      "file_ref_hd": {
+        "id": "5888564191912055821",
+        "access_hash": "1192127861660205152",
+        "file_reference": "BgAAAAEIDwTcAAABN2s28h+Wm+ywvuCpV/44LnoYZ/yz",
+        "mime_type": "video/mp4",
+        "size": 501246351,
+        "dc_id": 4
+      },
+      "file_ref_sd": null,
+      "published_at_hd": "2027-01-01T00:24:00.130Z",
+      "telegram_msg_id": 311
+    }
   ]
 }
